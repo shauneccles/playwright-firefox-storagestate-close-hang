@@ -1,0 +1,12 @@
+{
+  "name": "playwright-firefox-storagestate-close-hang",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs",
+    "repro:protocol": "node repro-protocol.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}
